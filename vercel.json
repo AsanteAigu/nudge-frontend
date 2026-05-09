@@ -1,4 +1,12 @@
 {
+  "env": {
+    "VITE_API_URL": "https://nudge-backend-hkj1.onrender.com"
+  },
+  "build": {
+    "env": {
+      "VITE_API_URL": "https://nudge-backend-hkj1.onrender.com"
+    }
+  },
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ]
